@@ -13,7 +13,7 @@ me
 
 ### 🛠 What I work with
 
-- **Edge & cloud:** Cloudflare Workers, Pages, D1, KV, R2, Durable Objects, Queues, Workflows, Workers AI · fly.io · Supabase · AWS · Exoscale
+- **Edge & cloud:** Cloudflare Workers, D1, KV, R2, Durable Objects, Queues, Workflows, Workers AI · fly.io · Supabase · AWS · Exoscale
 - **Languages:** Gleam · TypeScript / JavaScript · Elixir · Go
 - **Frontend:** SolidJS · React · Lustre · Tailwind · MithrilJS
 - **Backend:** Node.js · Phoenix / LiveView · Astro / tRPC · REST APIs
